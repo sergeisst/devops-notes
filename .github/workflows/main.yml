@@ -1,0 +1,16 @@
+name: My First DevOps Pipeline
+
+on: [push]
+
+jobs:
+  run-my-script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Make script executable
+        run: chmod +x scripts/system_info.sh
+        
+      - name: Run script
+        run: ./scripts/system_info.sh
