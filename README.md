@@ -1,4 +1,4 @@
-![CI Pipeline](https://github.com/sergei7sst/devops-notes/actions/workflows/main.yml/badge.svg)
+![CI Pipeline](https://github.com/sergei7sst/devops-notes/actions/workflows/main.yml/badge.svg?branch=main)
 # Мой путь в DevOps 
 
 Привет! Меня зовут Сергей, и я изучаю DevOps в Школе 21 (Сбер). 
