@@ -12,7 +12,7 @@ jobs:
       - name: Check Bash syntax (ShellCheck)
         run: |
           sudo apt-get update && sudo apt-get install -y shellcheck
-          shellcheck script/system_info.sh
+          shellcheck scripts/system_info.sh
 
       - name: Make script executable
         run: chmod +x scripts/system_info.sh
