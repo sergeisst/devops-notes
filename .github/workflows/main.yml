@@ -15,7 +15,7 @@ jobs:
           shellcheck scripts/system_info.sh
 
       - name: Make script executable
-        run: chmod +x scripts/system_info.sh
+        run: chmod +x scripts/*.sh
         
       - name: Run script
         run: ./scripts/system_info.sh
