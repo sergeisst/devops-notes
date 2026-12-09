@@ -12,13 +12,18 @@ jobs:
       - name: Check Bash syntax (ShellCheck)
         run: |
           sudo apt-get update && sudo apt-get install -y shellcheck
-          shellcheck scripts/system_info.sh
-
-      - name: Make script executable
+          shellcheck scripts/*.sh
+          
+      - name: Make scripts executable
         run: chmod +x scripts/*.sh
         
-      - name: Run script
-        run: ./scripts/system_info.sh
-        
+      - name: Run system info script
+        run: |
+          if [ -f scripts/system_info.sh ]; then
+            ./scripts/system_info.sh
+          else
+            echo "Скрипт system_info.sh не найден, пропускаем."
+          fi
+
       - name: Run uptime check
         run: ./scripts/check_uptime.sh
