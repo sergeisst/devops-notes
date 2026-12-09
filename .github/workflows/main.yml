@@ -19,3 +19,6 @@ jobs:
         
       - name: Run script
         run: ./scripts/system_info.sh
+        
+      - name: Run uptime check
+        run: ./scripts/check_uptime.sh
